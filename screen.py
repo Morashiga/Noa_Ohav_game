@@ -71,4 +71,4 @@ class Screen:
 
     def update(self):
         pygame.display.flip()
-    # updating the current display with the one that the player loaded
+    # updating the current display 
